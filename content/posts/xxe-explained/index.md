@@ -1,6 +1,6 @@
 ---
-date: 2026-11-07
-title: "XXE Explained"
+date: 1026-11-07
+title: "WIP - XXE Explained - WIP"
 categories: ["Web App Pentesting"]
 tags: ["XXE", "Web", "SSRF", "PortSwigger", "OOB"]
 author: "Corey Farley"
