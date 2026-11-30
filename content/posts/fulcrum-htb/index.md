@@ -1,5 +1,5 @@
 ---
-date: 2026-11-03
+date: 2026-11-08
 title: "WIP - Fulcrum | HackTheBox - WIP"
 categories: ["Web App Pentesting", "Active Directory Pentesting"]
 tags: ["HackTheBox", "LFI", "SSRF", "API", "File Upload"]
